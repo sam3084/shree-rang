@@ -1,0 +1,6 @@
+{
+  "name": "Shree Rang — Panipuri & Sandwich",
+  "description": "Shree Rang (Shop No. 16, Jahangirpura, Surat) — Freshly pressed Mumbai sandwiches, grilled specials, and Kutchi Dabeli. Order online with instant Paytm UPI and card checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
